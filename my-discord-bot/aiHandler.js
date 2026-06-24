@@ -150,7 +150,7 @@ export async function getAIResponse(history, guildId) {
     const systemPrompt = baseSystemPrompt + traitsSection + "\n\n" + uptimeContext;
     
     const response = await openrouter.chat.send({
-      model: "x-ai/grok-4.1-fast",
+      model: "x-ai/grok-4.3",
       messages: [
         { role: "system", content: systemPrompt },
         ...history,
